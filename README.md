@@ -7,6 +7,7 @@
 
 - [GlobalTrace](https://review.nxtrace.org/globaltrace/)：浏览器里的全球路由追踪工具，可从不同国家、城市、ASN 或 network 发起 trace，适合排查 VPS、CDN、Anycast 和跨境访问路径。也可以直接 [打开工具](https://lg.nxtrace.org/)。
 - [PING 站](https://ping.nxtrace.org/)：提供商家线路的网络历史监控数据。
+- [中国运营商资费观察](https://tariff-monitor.nxtrace.org/)：按地区查询移动、联通、电信和广电公示的手机套餐与家庭宽带资费。可对比月费、流量和宽带速率，查看调价、条款变更和停售记录。
 
 ## 现有评测
 
