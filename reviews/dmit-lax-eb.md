@@ -41,12 +41,12 @@ redirect_from:
 
 | 套餐 | vCPU | 内存 | SSD | 流量（双向） | 端口 | 价格（月付折算） |
 |---|---:|---:|---:|---:|---:|---:|
-| LAX.AS3.EB.TINY | 1 | 2 GB | 20 GB | 1500 GB | 2 Gbps | $10.90 |
-| LAX.AS3.EB.POCKET | 2 | 2 GB | 40 GB | 3000 GB | 4 Gbps | $16.90 |
-| LAX.AS3.EB.STARTER | 2 | 2 GB | 80 GB | 5000 GB | 10 Gbps | $34.90 |
-| LAX.AS3.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $62.90 |
-| LAX.AS3.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $87.90 |
-| LAX.AS3.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $199.90 |
+| LAX.AS3.EB.TINY | 1 | 2 GB | 20 GB | 1500 GB | 2 Gbps | $11.90 |
+| LAX.AS3.EB.POCKET | 2 | 2 GB | 40 GB | 3000 GB | 4 Gbps | $17.90 |
+| LAX.AS3.EB.STARTER | 2 | 2 GB | 80 GB | 5000 GB | 10 Gbps | $37.90 |
+| LAX.AS3.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $67.90 |
+| LAX.AS3.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $95.90 |
+| LAX.AS3.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $219.90 |
 
 > 说明：套餐含 `IPv6 /64`；TINY、POCKET、STARTER、MINI、MICRO 为 `1 IPv4`，MEDIUM 为 `2 IPv4`；均含 DDoS Protect（Standard）；超额后不限量限速为 TINY/POCKET/STARTER 4 Mbps、MINI/MICRO 8 Mbps、MEDIUM 10 Mbps。
 
@@ -57,11 +57,11 @@ redirect_from:
 
 | 套餐 | vCPU | 内存 | SSD | 流量（双向） | 端口 | 价格（月付折算） |
 |---|---:|---:|---:|---:|---:|---:|
-| LAX.AN4.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $72.90 |
-| LAX.AN4.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $102.90 |
-| LAX.AN4.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $239.90 |
-| LAX.AN4.EB.LARGE | 8 | 16 GB | 320 GB | 50000 GB | 10 Gbps | $459.90 |
-| LAX.AN4.EB.GIANT | 12 | 24 GB | 640 GB | 100000 GB | 10 Gbps | $929.90 |
+| LAX.AN4.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $80.90 |
+| LAX.AN4.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $113.90 |
+| LAX.AN4.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $259.90 |
+| LAX.AN4.EB.LARGE | 8 | 16 GB | 320 GB | 50000 GB | 10 Gbps | $509.90 |
+| LAX.AN4.EB.GIANT | 12 | 24 GB | 640 GB | 100000 GB | 10 Gbps | $1049.90 |
 
 > 说明：套餐含 `IPv6 /64`；MINI、MICRO 为 `1 IPv4`，MEDIUM/LARGE 为 `2 IPv4`，GIANT 为 `3 IPv4`；均含 DDoS Protect（Standard）；超额后不限量限速为 MINI/MICRO 8 Mbps、MEDIUM/LARGE/GIANT 10 Mbps。
 
@@ -72,11 +72,11 @@ redirect_from:
 
 | 套餐 | vCPU | 内存 | SSD | 流量（双向） | 端口 | 价格（月付折算） |
 |---|---:|---:|---:|---:|---:|---:|
-| LAX.AN5.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $79.90 |
-| LAX.AN5.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $110.90 |
-| LAX.AN5.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $289.90 |
-| LAX.AN5.EB.LARGE | 8 | 16 GB | 320 GB | 50000 GB | 10 Gbps | $499.90 |
-| LAX.AN5.EB.GIANT | 12 | 24 GB | 640 GB | 100000 GB | 10 Gbps | $1009.90 |
+| LAX.AN5.EB.MINI | 4 | 4 GB | 80 GB | 10000 GB | 10 Gbps | $87.90 |
+| LAX.AN5.EB.MICRO | 4 | 4 GB | 160 GB | 14000 GB | 10 Gbps | $124.90 |
+| LAX.AN5.EB.MEDIUM | 6 | 8 GB | 160 GB | 30000 GB | 10 Gbps | $299.90 |
+| LAX.AN5.EB.LARGE | 8 | 16 GB | 320 GB | 50000 GB | 10 Gbps | $579.90 |
+| LAX.AN5.EB.GIANT | 12 | 24 GB | 640 GB | 100000 GB | 10 Gbps | $1199.90 |
 
 > 说明：套餐含 `IPv6 /64`；MINI、MICRO 为 `1 IPv4`，MEDIUM/LARGE 为 `2 IPv4`，GIANT 为 `3 IPv4`；均含 DDoS Protect（Standard）；超额后不限量限速为 MINI/MICRO 8 Mbps、MEDIUM/LARGE/GIANT 10 Mbps。
 
