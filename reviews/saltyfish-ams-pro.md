@@ -104,8 +104,8 @@ redirect_from:
 </details>
 
 ### 实时监控
-- **实时三网 ICMP**：<https://ping.nxtrace.org/goto/ZMX6at7DR>
-- **实时三网 TCP**：<https://ping.nxtrace.org/goto/ZSTRBt7DR>
+- **实时三网 ICMP**：<https://ping.nxtrace.org/d/bdvog263hhr0gc/e4b889-e7bd91-icmpe79b91-e6b58b-v2?orgId=1&var-interval=10s&var-job=All&var-target=Saltyfish.AMS.Pro&from=now-24h&to=now&timezone=browser>
+- **实时三网 TCP**：<https://ping.nxtrace.org/d/adpkl567ez280a/e4b889-e7bd91-tcpe79b91-e6b58b-v1?orgId=1&var-interval=10s&var-job=All&var-target=Saltyfish.AMS.Pro:443&from=now-24h&to=now&timezone=browser>
 - **官方 Looking Glass**：<https://lg.saltyfish.io/?router=ams-premium>
 - **北京三网延迟监控截图**：
   <details markdown="1">
