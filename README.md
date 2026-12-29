@@ -1,13 +1,12 @@
 # nanase's REVIEW
 
-这是一个专注于云服务器测评的网站，不定时更新。  
-与我联系（意见/投稿）：[t.me/nanaselog](https://t.me/nanaselog)
+本站专注于云服务器评测。
 
 ## 网络工具
 
-- [GlobalTrace](https://review.nxtrace.org/globaltrace/)：浏览器里的全球路由追踪工具，可从不同国家、城市、ASN 或 network 发起 trace，适合排查 VPS、CDN、Anycast 和跨境访问路径。也可以直接 [打开工具](https://lg.nxtrace.org/)。
-- [PING 站](https://ping.nxtrace.org/)：提供商家线路的网络历史监控数据。
-- [中国运营商资费观察](https://tariff-monitor.nxtrace.org/)：按地区查询移动、联通、电信和广电公示的手机套餐与家庭宽带资费。可对比月费、流量和宽带速率，查看调价、条款变更和停售记录。
+- **GlobalTrace**：[立即测路由](https://lg.nxtrace.org/) · [工具介绍](https://review.nxtrace.org/globaltrace/) — 在浏览器从全球多地发起路由追踪，排查 VPS、CDN、Anycast 与跨境绕路。
+- **PING 站**：[查延迟与丢包](https://ping.nxtrace.org/) — 查看各商家线路的三网历史监控数据。
+- **中国运营商资费观察**：[查运营商资费](https://tariff-monitor.nxtrace.org/) — 按地区查询移动、联通、电信和广电公示套餐、宽带速率及调价停售记录。
 
 ## 现有评测
 
@@ -91,3 +90,7 @@
 - Paji：[blog.mntpaji.com](https://blog.mntpaji.com)
 - 米莉亚：[mireya.moe](https://mireya.moe)
 - Crazy：[blog.csgo.ovh](https://blog.csgo.ovh)
+
+## 联系与投稿
+
+与我联系（意见/投稿）：[t.me/nanaselog](https://t.me/nanaselog)

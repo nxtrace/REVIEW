@@ -8,7 +8,7 @@ permalink: /globaltrace/
 
 # GlobalTrace 全球路由追踪工具
 
-GlobalTrace 是 NextTrace 官方做的网页路由追踪工具，不是 App，也不用安装客户端，浏览器打开就能用。
+从全球不同地区查看目标的访问路径，排查 VPS、CDN、Anycast 与跨境绕路——浏览器打开即可测路由，无需安装客户端。
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 24px;">
   <a href="https://lg.nxtrace.org/" style="display: inline-flex; align-items: center; padding: 10px 14px; background: #159957; border-radius: 6px; color: #ffffff; text-decoration: none; font-weight: 700;">打开 GlobalTrace</a>
@@ -17,7 +17,16 @@ GlobalTrace 是 NextTrace 官方做的网页路由追踪工具，不是 App，�
 
 ![GlobalTrace 首页]({{ '/assets/images/globaltrace/home.webp' | relative_url }})
 
+*首页静态截图。点击上方“打开 GlobalTrace”发起测试。*
+
 平时看 VPS、CDN、Anycast 或跨境访问问题时，本机 nexttrace 只能看到自己当前位置出去的一条路，视角比较窄。GlobalTrace 把 Globalping 和 NextTrace 融合：用 Globalping 的全球 probes 发起 trace，再用 NextTrace 的数据库补 hop 的地理位置、ASN、运营商 / ISP 等信息。
+
+## 适合哪些场景
+
+- 看某台 VPS 从不同地区访问路径怎么样
+- 看 CDN / Anycast 落点和线路差异
+- 看某些 ASN 或城市到目标是不是绕路
+- 排查跨境访问时，找多个观察点对比
 
 ## 能看什么
 
@@ -32,18 +41,13 @@ GlobalTrace 是 NextTrace 官方做的网页路由追踪工具，不是 App，�
 
 ![路由结果页]({{ '/assets/images/globaltrace/results.webp' | relative_url }})
 
-## 适合哪些场景
-
-- 看某台 VPS 从不同地区访问路径怎么样
-- 看 CDN / Anycast 落点和线路差异
-- 看某些 ASN 或城市到目标是不是绕路
-- 排查跨境访问时，找多个观察点对比
+*路由追踪结果示例（静态截图）*
 
 ## 限制
 
 Globalping 本身有 credits / rate limit；部分 hop 没有可定位 GeoIP 也正常。它不是万能回程测试，只是 Globalping probe 到目标的路径视角。
 
-项目 GPL-3.0 开源，前端是 React + MapLibre，后端跑在 Cloudflare Workers。如果有 bug 或者觉得哪里不好用，可以回帖或提 GitHub issue。
+项目 GPL-3.0 开源，前端是 React + MapLibre，后端跑在 Cloudflare Workers。如有问题或建议，请提交 [GitHub Issue](https://github.com/nxtrace/GlobalTrace/issues) 或联系 [t.me/nanaselog](https://t.me/nanaselog)。
 
 ## 更多截图
 
